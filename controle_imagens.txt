@@ -225,3 +225,4 @@
 2026-10-15|financas|https://images.pexels.com/photos/6310123/pexels-photo-6310123.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-10-16|investimentos|https://images.pexels.com/photos/29879922/pexels-photo-29879922.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-11-23|mercado|https://images.pexels.com/photos/40502248/pexels-photo-40502248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+2026-11-23|investimentos|https://images.pexels.com/photos/31853838/pexels-photo-31853838.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
